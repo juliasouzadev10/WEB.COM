@@ -1,0 +1,479 @@
+  :root {
+    --main-color: #021024;
+    --black: #1f4b89;
+    --bg: #203352;
+    --border: #050b14;
+    --light-color: #f5f7fa;
+    font-size: 10px;
+}
+
+
+ *{
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    border: 0;
+    text-decoration: none;
+    transition: 0.1s linear;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: var(--main-color);
+    animation: fadeIn 1s ease-in-out;
+}
+
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.logo {
+    font-size: 0.8;
+    font-weight: bold;
+    flex: 1;
+}
+
+.logo-nav {
+    height: 60px;
+    width: auto;
+}
+
+.aj {
+    color: #1f4b89;
+}
+
+.marmoraria {
+    color: #ffffff;
+}
+
+section {
+     padding: 3rem 2rem;
+     margin: 0 auto;
+     max-width: 1200px;
+}
+.header {
+    position : fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 99;
+    border-bottom: (var(--border));
+    background-color: var(--bg);
+
+}
+
+.header section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem; 
+
+
+}
+
+.navbar {
+      position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 3rem;
+}
+
+.navbar a {
+    margin: 0 1rem;
+    font-size: 1.8rem;
+    color: #fff;
+}
+
+.navbar a:hover {
+    color: var(--bg);
+    border-bottom: 0.1rem solid;
+    padding-bottom: 0.5rem; 
+}
+
+.icons img {
+    cursor: pointer;
+}
+
+.icons img:hover {
+    width: 40px;
+    height: 40px;
+}
+
+.btn {
+    background: var(--main-color);
+    color: #fff;
+    padding: 1rem 3rem;
+    font-size: 1.7rem;
+    cursor: pointer;
+    margin-top: 1rem;
+    display: inline-block;
+}
+
+.btn:hover {
+    letter-spacing: 0.1rem;
+}
+
+.home-container {
+    background: url("https://i.pinimg.com/736x/1b/48/f6/1b48f6f129e1d64b664239fd611c2480.jpg");
+    height: 100vh;
+    background-position: center;
+    background-size: cover;
+}
+
+.home-container section {
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.content h3 {
+    color: #fff;
+    font-size: 6rem;
+
+}
+
+.content p {
+    color: #fff;
+    font-size: 2rem;
+    font-weight: 100;
+    line-height: 1.8;
+    padding: 1rem 0;
+
+}
+
+.content {
+    max-width: 110rem;
+}
+.title {
+    font-size: 5rem;
+    color: var(--main-color);
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 4rem;
+}
+
+.title span {
+    color: #fff;
+     text-transform: uppercase;
+
+}
+
+.about .row {
+    display: flex;
+    align-items: flex-start;
+    background-color: var(--border);
+    gap: 3rem;
+    flex-wrap: wrap;
+    padding: 3rem;
+    border-radius: 10px;
+} 
+.about .row .container-image {
+    flex: 1 1 45%;
+    
+    /* ADICIONE ESSAS TRÊS LINHAS ABAIXO: */
+    display: flex;
+    justify-content: center; /* Centraliza a imagem na horizontal */
+    align-items: center;     /* Centraliza a imagem na vertical */
+}
+
+.about .row .container-image img {
+    width: 100%;
+    max-width: 600px; /* <--- Ajuste esse valor (ex: 450px, 500px) para o tamanho que achar mais bonito */
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+
+.about.row.content {
+    flex: 1 1 50rem;
+    padding: 2rem;
+
+}
+
+.about.row.content h3 {
+    font-size: 3rem;
+    color: #fff;
+}
+
+.about.row.content p {
+    font-size: 1.6rem;
+    color: #fff;
+    padding: 1rem 0;
+    line-height: 1.8;
+}
+
+
+
+.projetos .box-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.projetos .box-container .box {
+    text-align: center;
+    border: var(--border);
+    padding: 1.5rem; 
+    background: rgba(255,255,255,0.02); /* Opcional: dá um fundinho sutil */
+    border-radius: 15px;
+    
+    /* Configura o tamanho dos blocos para ficarem lado a lado */
+    flex: 1 1 30rem;         /* O tamanho base de cada foto será ~300px */
+    max-width: 380px;
+}
+
+.projetos .box-container .box img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 20px;
+    transition: 0.3s;
+    padding: 1rem;
+}
+
+.projetos .box:hover img {
+    transform: scale(1.05);
+    padding: 1rem;
+}
+
+.projetos .box-container .box h3 {
+    color: #fff;
+    font-size: 2rem;
+    padding: 1rem 0;
+}
+.projetos .box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+section {
+    padding: 3rem 2rem;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+.title {
+    color: #fff;
+}
+
+.feedbacks .box-container {
+     display: flex;
+   flex-direction: column;
+    gap: 2rem;
+    margin-top: 2rem;
+    align-items: center;
+}
+
+.feedbacks .box-container .box {
+     text-align: center;
+ border: var(--border);
+ padding: 1rem; 
+}
+
+.feedbacks .box-container .box img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 20px;
+    transition: 0.3s;
+    padding: 1rem;
+}
+
+
+.feedbacks .box:hover img {
+    transform: scale(1.05);
+    padding: 1rem;
+}
+
+
+.feedbacks .box-container .box h3 {
+    color: #fff;
+    font-size: 2rem;
+    padding: 1rem 0;
+}
+
+.feedbacks .box {
+    text-align: center;
+    border: var(--border);
+    padding: 1rem;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.03);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    transition: 0.3s;
+    height: max-content;
+}
+
+/* Centraliza a div 'share' dentro do rodapé */
+.footer {
+    display: flex;
+    justify-content: center;
+    padding: 2rem;
+}
+
+/* Organiza o ícone e o texto lado a lado */
+.footer .share {
+    display: flex;
+    align-items: center; /* Centraliza verticalmente o ícone e o texto */
+    gap: 1rem;           /* Cria um espacinho de 10px entre a imagem e o texto */
+}
+
+/* Estiliza o texto do Instagram */
+.footer .share .instagram-text {
+    font-size: 1.8rem;   /* Ajusta o tamanho da fonte */
+    color: #ffffff;      /* Cor branca para contrastar com o fundo */
+    font-weight: 500;    /* Deixa a fonte ligeiramente mais grossa */
+}
+
+.footer .share .insta-icon {
+    width: 30px;
+    height: 30px;
+}
+
+section {
+    padding: 3rem 2rem;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+.endereco {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;    
+    justify-content: center;
+    text-align: center;
+    padding: 3rem 2rem;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+.endereco iframe {
+    max-width: 100%;      
+    border-radius: 10px;   
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2); 
+}
+/* ==========================================================================
+   CONFIGURAÇÕES PARA CELULAR (Telas de até 768px de largura)
+   ========================================================================== */
+@media (max-width: 768px) {
+    
+    /* 1. Ajusta o tamanho da fonte global para não quebrar os textos */
+    html {
+        font-size: 55%; /* Diminui um pouco a proporção do 'rem' no celular */
+    }
+
+    /* 2. Corrige o Menu/Header */
+    .header section {
+        flex-direction: column; /* Coloca a logo em cima e o menu embaixo */
+        gap: 1.5rem;
+    }
+
+    .header .navbar {
+        position: static;   /* Remove aquela centralização absoluta do PC */
+        transform: none;
+        flex-wrap: wrap;    /* Se os links forem muitos, eles pulam de linha */
+        justify-content: center;
+        gap: 1.5rem;
+    }
+
+    .header .navbar a {
+        font-size: 1.5rem;  /* Diminui um pouco o tamanho dos links */
+        margin: 0 0.5rem;
+    }
+
+    /* 3. Ajusta a seção de Início (Home) */
+    .content h3 {
+        font-size: 4rem;    /* Diminui o título gigante para caber na tela do celular */
+    }
+
+    .content p {
+        font-size: 1.6rem;
+    }
+
+    /* 4. Força a imagem e o texto do 'Sobre Nós' a ficarem um embaixo do outro */
+    .about .row {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .about .row .container-image, 
+    .about .row .content {
+        flex: 1 1 100%;    /* Faz cada bloco ocupar a largura inteira da tela */
+        width: 100%;
+    }
+    
+    /* 5. Garante que o mapa do endereço não quebre a tela para as laterais */
+    .endereco iframe {
+        width: 100%;
+        height: 300px;     /* Diminui a altura do mapa no celular para facilitar a rolagem */
+    }
+}
+
+footer{
+    background:linear-gradient(180deg,#16233d,#0b0f17);
+    color:var(--branco);
+    padding:5rem 8%;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:3rem;
+    border-top:2px solid rgba(255,255,255,.08);
+}
+
+footer section{
+    display:flex;
+    flex-direction:column;
+}
+
+footer h3{
+    color:#fff;
+    font-size:2rem;
+    margin-bottom:1.2rem;
+}
+
+footer h4{
+    color:#6ea8ff;
+    font-size:1.6rem;
+    margin-bottom:1rem;
+}
+
+footer p{
+    color:#d0d6e3;
+    font-size:1.5rem;
+    line-height:1.8;
+}
+
+footer a{
+    color:#d0d6e3;
+    transition:.3s;
+}
+
+footer a:hover{
+    color:#6ea8ff;
+}
+
+.instagram{
+    display:inline-flex;
+    align-items:center;
+    gap:.8rem;
+}
+
+.copyright{
+    grid-column:1/-1;
+    text-align:center;
+    margin-top:2rem;
+    padding-top:2rem;
+    border-top:1px solid rgba(255,255,255,.08);
+    color:#8f9bb2;
+}
